@@ -50,4 +50,4 @@ body { font-family: "GPT Font", sans-serif; }
 
 ## 许可证
 
-[GPL-3.0](LICENSE)：GNU General Public License v3.0。
+[SIL OFL 1.1](LICENSE)：SIL Open Font License, Version 1.1。
