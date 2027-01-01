@@ -1,0 +1,158 @@
+{
+  "Basic Latin": {
+    "mapped": 95,
+    "block_codepoint_span": 128,
+    "range": "U+0000–U+007F"
+  },
+  "Latin-1 Supplement": {
+    "mapped": 95,
+    "block_codepoint_span": 128,
+    "range": "U+0080–U+00FF"
+  },
+  "Latin Extended-A": {
+    "mapped": 128,
+    "block_codepoint_span": 128,
+    "range": "U+0100–U+017F"
+  },
+  "Latin Extended-B": {
+    "mapped": 205,
+    "block_codepoint_span": 208,
+    "range": "U+0180–U+024F"
+  },
+  "IPA Extensions": {
+    "mapped": 96,
+    "block_codepoint_span": 96,
+    "range": "U+0250–U+02AF"
+  },
+  "Spacing Modifier Letters": {
+    "mapped": 41,
+    "block_codepoint_span": 80,
+    "range": "U+02B0–U+02FF"
+  },
+  "Latin Extended Additional": {
+    "mapped": 247,
+    "block_codepoint_span": 256,
+    "range": "U+1E00–U+1EFF"
+  },
+  "Greek and Coptic": {
+    "mapped": 71,
+    "block_codepoint_span": 144,
+    "range": "U+0370–U+03FF"
+  },
+  "Greek Extended": {
+    "mapped": 193,
+    "block_codepoint_span": 256,
+    "range": "U+1F00–U+1FFF"
+  },
+  "Cyrillic": {
+    "mapped": 94,
+    "block_codepoint_span": 256,
+    "range": "U+0400–U+04FF"
+  },
+  "General Punctuation": {
+    "mapped": 68,
+    "block_codepoint_span": 112,
+    "range": "U+2000–U+206F"
+  },
+  "Mathematical Operators": {
+    "mapped": 215,
+    "block_codepoint_span": 256,
+    "range": "U+2200–U+22FF"
+  },
+  "Box Drawing": {
+    "mapped": 128,
+    "block_codepoint_span": 128,
+    "range": "U+2500–U+257F"
+  },
+  "CJK Symbols and Punctuation": {
+    "mapped": 34,
+    "block_codepoint_span": 64,
+    "range": "U+3000–U+303F"
+  },
+  "Hiragana": {
+    "mapped": 87,
+    "block_codepoint_span": 96,
+    "range": "U+3040–U+309F"
+  },
+  "Katakana": {
+    "mapped": 90,
+    "block_codepoint_span": 96,
+    "range": "U+30A0–U+30FF"
+  },
+  "Bopomofo": {
+    "mapped": 37,
+    "block_codepoint_span": 48,
+    "range": "U+3100–U+312F"
+  },
+  "Hangul Compatibility Jamo": {
+    "mapped": 51,
+    "block_codepoint_span": 96,
+    "range": "U+3130–U+318F"
+  },
+  "CJK Unified Ideographs Extension A": {
+    "mapped": 4799,
+    "block_codepoint_span": 6592,
+    "range": "U+3400–U+4DBF"
+  },
+  "CJK Unified Ideographs": {
+    "mapped": 20992,
+    "block_codepoint_span": 20992,
+    "range": "U+4E00–U+9FFF"
+  },
+  "Hangul Syllables": {
+    "mapped": 44,
+    "block_codepoint_span": 11172,
+    "range": "U+AC00–U+D7A3"
+  },
+  "Vertical Forms": {
+    "mapped": 10,
+    "block_codepoint_span": 16,
+    "range": "U+FE10–U+FE1F"
+  },
+  "CJK Compatibility Forms": {
+    "mapped": 27,
+    "block_codepoint_span": 32,
+    "range": "U+FE30–U+FE4F"
+  },
+  "Small Form Variants": {
+    "mapped": 26,
+    "block_codepoint_span": 32,
+    "range": "U+FE50–U+FE6F"
+  },
+  "Halfwidth and Fullwidth Forms": {
+    "mapped": 163,
+    "block_codepoint_span": 240,
+    "range": "U+FF00–U+FFEF"
+  },
+  "Miscellaneous Symbols and Pictographs": {
+    "mapped": 592,
+    "block_codepoint_span": 768,
+    "range": "U+1F300–U+1F5FF"
+  },
+  "Emoticons": {
+    "mapped": 80,
+    "block_codepoint_span": 80,
+    "range": "U+1F600–U+1F64F"
+  },
+  "Transport and Map Symbols": {
+    "mapped": 101,
+    "block_codepoint_span": 128,
+    "range": "U+1F680–U+1F6FF"
+  },
+  "Supplemental Symbols and Pictographs": {
+    "mapped": 235,
+    "block_codepoint_span": 256,
+    "range": "U+1F900–U+1F9FF"
+  },
+  "Symbols and Pictographs Extended-A": {
+    "mapped": 104,
+    "block_codepoint_span": 144,
+    "range": "U+1FA70–U+1FAFF"
+  },
+  "CJK Unified Ideographs Extension B": {
+    "mapped": 20616,
+    "block_codepoint_span": 42720,
+    "range": "U+20000–U+2A6DF"
+  },
+  "scope": "Compiled cmap count within block boundaries; block span includes reserved or control slots where applicable. Not a claim of full language or emoji sequence support."
+}

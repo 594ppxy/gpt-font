@@ -1,0 +1,8 @@
+{
+  "sampled_visible_glyphs": 240,
+  "TTF_WOFF2_normalized_geometry_mismatches": 0,
+  "TTF_CFF_normalized_geometry_differences": [],
+  "max_sampled_TTF_CFF_boundary_difference_font_units": 0,
+  "TTF_OTF_actual_raster_nonempty_sampled": 120,
+  "scope": "Polygon geometry normalized for redundant collinear vertices, samples only. Unoptimized CFF preserves original outline segments; up to 1 font unit of sampled boundary deviation is permitted only for encoding differences; rasterizers may differ by format."
+}

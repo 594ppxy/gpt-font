@@ -1,0 +1,68 @@
+{
+  "GPTFont-Regular.otf": {
+    "mapped_codepoints": 50721,
+    "original_drawn": 50718,
+    "glyph_count": 50721,
+    "sha256": "ae44275ffcc694cc37b9530774937420c5d3a047305df0ec3a354e9b94344652",
+    "size": 64884520,
+    "font_revision": 0.20599365234375,
+    "vertical_metrics_checked": 50721,
+    "spacing_checked": true,
+    "all_visible_bbox_extrema": [
+      -17,
+      -147,
+      1017,
+      897
+    ],
+    "metrics_overflow_count": 0
+  },
+  "GPTFont-Regular.ttf": {
+    "mapped_codepoints": 50721,
+    "original_drawn": 50718,
+    "glyph_count": 50721,
+    "sha256": "9e2a33b775da937f7cc7d3b9b3f4dac6f840b052c3cfa451cb53915349a1c62f",
+    "size": 50255316,
+    "font_revision": 0.20599365234375,
+    "vertical_metrics_checked": 50721,
+    "spacing_checked": true,
+    "all_visible_bbox_extrema": [
+      -17,
+      -147,
+      1017,
+      897
+    ],
+    "metrics_overflow_count": 0
+  },
+  "GPTFont-Regular.woff2": {
+    "mapped_codepoints": 50721,
+    "original_drawn": 50718,
+    "glyph_count": 50721,
+    "sha256": "45848126649f88c32ad77efd7472267723304fe2fb0318aea43d652d41ddb6dd",
+    "size": 11379580,
+    "font_revision": 0.20599365234375,
+    "vertical_metrics_checked": 50721,
+    "spacing_checked": true,
+    "all_visible_bbox_extrema": [
+      -17,
+      -147,
+      1017,
+      897
+    ],
+    "metrics_overflow_count": 0
+  },
+  "categories": {
+    "Hanzi": 46407,
+    "ASCII": 94,
+    "punctuation/other": 1664,
+    "Latin extended": 781,
+    "Greek": 264,
+    "Cyrillic": 94,
+    "emoji/symbol": 1142,
+    "Kana": 177,
+    "Hangul Jamo": 51,
+    "Hangul syllables": 44
+  },
+  "limitations": "Developmental handwritten outlines, one standalone glyph per mapped Unicode code point. Emoji monochrome, no ZWJ or variation-selector sequences. Visual review sampled, not all glyphs proofread. No borrowed fonts.",
+  "proof_pages_rendered": 7,
+  "proof_mode": "sampled pages"
+}

@@ -1,0 +1,39 @@
+# These substitutions reference independently hand-authored SVG glyphs.
+# No geometric transformation or automatic glyph generation.
+languagesystem DFLT dflt;
+languagesystem hani dflt;
+languagesystem kana dflt;
+lookup VerticalForms {
+    sub uni3001 by uniFE11;
+    sub uni3002 by uniFE12;
+    sub uni3008 by uniFE3F;
+    sub uni3009 by uniFE40;
+    sub uni300A by uniFE3D;
+    sub uni300B by uniFE3E;
+    sub uni300C by uniFE41;
+    sub uni300D by uniFE42;
+    sub uni300E by uniFE43;
+    sub uni300F by uniFE44;
+    sub uni3010 by uniFE3B;
+    sub uni3011 by uniFE3C;
+    sub uni3014 by uniFE39;
+    sub uni3015 by uniFE3A;
+    sub uni3016 by uniFE17;
+    sub uni3017 by uniFE18;
+    sub uni2026 by uniFE19;
+    sub uniFF0C by uniFE10;
+    sub uniFF1A by uniFE13;
+    sub uniFF1B by uniFE14;
+    sub uniFF01 by uniFE15;
+    sub uniFF1F by uniFE16;
+    sub uniFF08 by uniFE35;
+    sub uniFF09 by uniFE36;
+    sub uniFF5B by uniFE37;
+    sub uniFF5D by uniFE38;
+} VerticalForms;
+feature vert {
+    lookup VerticalForms;
+} vert;
+feature vrt2 {
+    lookup VerticalForms;
+} vrt2;

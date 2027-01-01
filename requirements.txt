@@ -1,0 +1,6 @@
+fonttools[woff]>=4.55
+brotli
+Pillow
+# Optional visual QA only; not used to generate glyphs.
+numpy
+scipy

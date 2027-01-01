@@ -1,0 +1,7 @@
+{
+  "official_data": "Unicode emoji-test.txt (local distribution; singleton fully-qualified entries)",
+  "actual_mapped_singleton_emoji": 1130,
+  "official_singletons_considered": 1170,
+  "unmapped_singleton_emoji": 40,
+  "scope": "Actual monocolor glyph coverage. Some emojis require color distinction or additional presentation sequences; unsupported intentionally not faked. No ZWJ/flag pair/skin tone/variation sequence support asserted."
+}

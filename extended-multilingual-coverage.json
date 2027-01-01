@@ -1,0 +1,26 @@
+{
+  "Polytonic Greek 1": {
+    "sample": "Ἐν ἀρχῇ ἦν ὁ λόγος.",
+    "missing": []
+  },
+  "Polytonic Greek 2": {
+    "sample": "ἄνθρωπος, φιλοσοφία, ἀρετή.",
+    "missing": []
+  },
+  "Polytonic Greek 3": {
+    "sample": "Τῇ γλώσσῃ τῇ ἡμετέρᾳ.",
+    "missing": []
+  },
+  "Vietnamese": {
+    "sample": "Tiếng Việt: Nguyễn, Trường, ước mơ.",
+    "missing": []
+  },
+  "Russian": {
+    "sample": "Съешь ещё этих мягких французских булок, да выпей чаю.",
+    "missing": []
+  },
+  "Chinese": {
+    "sample": "皮皮虾的新年目标：好好学习，独立创造。",
+    "missing": []
+  }
+}

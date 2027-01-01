@@ -1,0 +1,21 @@
+{
+  "full_GB2312": {
+    "mapped": 7445,
+    "standard_codepoint_total": 7445,
+    "missing": 0,
+    "characters_missing": ""
+  },
+  "GB2312_Hanzi": {
+    "mapped": 6763,
+    "standard_codepoint_total": 6763,
+    "missing": 0,
+    "characters_missing": ""
+  },
+  "GB2312_other": {
+    "mapped": 682,
+    "standard_codepoint_total": 682,
+    "missing": 0,
+    "characters_missing": ""
+  },
+  "scope": "Compiled cmap coverage only; not semantic validation. Includes ideographic space if actually mapped."
+}
