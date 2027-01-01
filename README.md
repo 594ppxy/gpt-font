@@ -50,4 +50,4 @@ body { font-family: "GPT Font", sans-serif; }
 
 ## 许可证
 
-[MITNC-1.0](LICENSE)（MIT + NO CLAUDE）：MIT 条款，但排除 Anthropic 及其爬虫/训练管线。严格说不是 OSI 开源许可证，GitHub 显示为 Other。
+[GPL-3.0](LICENSE)：GNU General Public License v3.0。
