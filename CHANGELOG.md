@@ -17,6 +17,10 @@
 - 45,225 original SVG paths, 40,918 Han. Complete basic CJK and GBK Han repertoire at source; Unicode Extension B 15,127. Independent paths for all 128 box symbols and 63 halfwidth punctuation/kana; conservative codepage metadata based on actual mapping.
 - Full prior 40,623 source snapshot preserved, source provenance verification pass; newly quarantined drafts excluded.
 
+## Unreleased · Latin spacing & metadata (Google Fonts review)
+- Latin side bearings retuned following Google Fonts onboarding feedback: narrow glyphs (i, l, punctuation) use symmetric 50-unit bearings with no advance floor; right-open r/f/t use a 30-unit right bearing; j uses a 25-unit left bearing; space advance 500 → 280. Outlines unchanged (horizontal translation only where the left bearing changed).
+- Metadata: OS/2 vendor ID set to `PPX `; name table now carries copyright (nameID 0), vendor URL (11), license description (13) and license URL (14) for SIL OFL 1.1.
+
 ## v0.2.6 · Final overnight snapshot
 - 50,718 literal independent visible originals (46,407 unified Han and 40 compatibility Han). New 5,493 accepted, 245 quarantined.
 - 615 additional distinct visual review samples, 101 independent complete manual redesigns, previous originals archived.

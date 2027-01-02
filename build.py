@@ -97,7 +97,7 @@ def draw(pen,rings):
   pen.closePath()
 char_files=sorted((ROOT/'glyphs').glob('U*.svg'))
 order=['.notdef','space','uni3000']; maps={0x20:'space',0xa0:'space',0x3000:'uni3000'}; outlines={'.notdef':[[(90,-70),(90,800),(910,800),(910,-70)],[(135,-25),(865,-25),(865,755),(135,755)]],'space':[],'uni3000':[]}
-metrics={'.notdef':(1000,90),'space':(500,0),'uni3000':(1000,0)}
+metrics={'.notdef':(1000,90),'space':(280,0),'uni3000':(1000,0)}
 seen={}
 compile_errors=[]
 # Cache only conversion results of identical original SVG bytes; no cached shape can be assigned to another character.
@@ -126,7 +126,19 @@ for f in char_files:
  seen[outlinehash]=f.name
  if 0x21<=cp<=0x7e or 0xa1<=cp<=0xbf or 0x2070<=cp<=0x209f or 0x1f00<=cp<=0x1fff or 0xc0<=cp<=0x2ff or 0x1e00<=cp<=0x1eff or 0x370<=cp<=0x52f:
   # Measured proportional advance and side bearings; never modifies source pen paths.
-  shift=65-min(xs);rings=[[(x+shift,y)for x,y in row]for row in rings];advance=max(250,max(xs)-min(xs)+130);lsb=65
+  # Latin spacing tuned per Google Fonts review (2027-01): narrow glyphs get
+  # symmetric 50-unit bearings with no advance floor; right-open r/f/t get a
+  # tighter 30-unit rsb; j (body on the right) gets a 25-unit lsb.
+  span=max(xs)-min(xs)
+  if cp in (0x72,0x66,0x74):  # r f t
+   lsb,rsb=65,30
+  elif cp==0x6a:  # j
+   lsb,rsb=25,65
+  elif span+130<250:  # narrow: i l and punctuation
+   lsb=rsb=50
+  else:
+   lsb=rsb=65
+  shift=lsb-min(xs);rings=[[(x+shift,y)for x,y in row]for row in rings];advance=span+lsb+rsb
  elif 0xff61<=cp<=0xff9f:
   # Halfwidth source path is independently hand-authored in narrow design space.
   # Center only its bearing; reject oversized original paths for manual redraw.
@@ -162,9 +174,15 @@ def base(tt):
  vm={n:(1000,vo-max((y for poly in outlines[n] for x,y in poly),default=0)) for n in order}
  fb.setupVerticalMetrics(vm);fb.setupVerticalHeader(ascent=500,descent=-500,lineGap=0)
  if not tt:fb.setupVerticalOrigins({n:vo for n in order},defaultVerticalOrigin=vo)
- fb.setupNameTable(names);fb.setupOS2(sTypoAscender=950,sTypoDescender=-200,sTypoLineGap=0,usWinAscent=980,usWinDescent=200,usWeightClass=400,fsSelection=0xC0,fsType=0,ulCodePageRange1=cp_range1,ulCodePageRange2=cp_range2,version=4);fb.setupPost()
+ fb.setupNameTable(names);fb.setupOS2(sTypoAscender=950,sTypoDescender=-200,sTypoLineGap=0,usWinAscent=980,usWinDescent=200,usWeightClass=400,fsSelection=0xC0,fsType=0,ulCodePageRange1=cp_range1,ulCodePageRange2=cp_range2,version=4,achVendID='PPX ');fb.setupPost()
  # Localized Windows names; these describe the same family, not a separate font.
  nt=fb.font['name'];nt.setName('GPT 手写体',1,3,1,0x0804);nt.setName('常规',2,3,1,0x0804);nt.setName('GPT 手写体 常规',4,3,1,0x0804)
+ # Copyright / license / vendor metadata (OFL 1.1, no Reserved Font Name).
+ for nid,val in ((0,'Copyright 2027 The GPT Font Project Authors (https://github.com/594ppxy/gpt-font)'),
+                 (11,'https://github.com/594ppxy/gpt-font'),
+                 (13,'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'),
+                 (14,'https://openfontlicense.org')):
+  nt.setName(val,nid,3,1,0x0409);nt.setName(val,nid,1,0,0)
  fb.setupHead(fontRevision=0.206,created=timestampSinceEpoch(1798725600),modified=timestampSinceEpoch(1798725600))
  fea=ROOT/'vertical_features.fea';kern=ROOT/'kerning_features.fea'
  if fea.exists() or kern.exists():
